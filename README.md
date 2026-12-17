@@ -1,6 +1,6 @@
 <div align="center">
 
-# hwpx-kit
+# hwpx-kit (중지)
 
 **한글(HWP/HWPX) 문서 자동화 — Claude Code 플러그인 & CLI**
 
